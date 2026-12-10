@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Nightly run against the public demo sites to catch drift
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Unit tests
+            suite: unit
+          - name: API tests
+            suite: demo-api
+          - name: Web tests (headless Chrome)
+            suite: demo-web
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Run ${{ matrix.name }}
+        env:
+          AUTOMATION_browserName: chrome (headless)
+        run: dotnet test -s tests/TestAutomation.Tests/Suites/${{ matrix.suite }}.runsettings --logger trx --results-directory TestResults -- RunConfiguration.TreatNoTestsAsError=true
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.suite }}-results
+          path: |
+            TestResults/
+            test-output/
+            Screenshot/
+          if-no-files-found: ignore

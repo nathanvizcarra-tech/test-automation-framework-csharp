@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>Selenium, Appium and REST test automation framework built on NUnit</Description>
+    <!-- References NUnit for assertions and hooks, but holds no tests itself -->
+    <IsTestProject>false</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" />
+    <PackageReference Include="Appium.WebDriver" />
+    <PackageReference Include="AWSSDK.S3" />
+    <PackageReference Include="ClosedXML" />
+    <PackageReference Include="Google.Apis.Sheets.v4" />
+    <PackageReference Include="MailKit" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+    <PackageReference Include="NUnit" />
+    <PackageReference Include="PdfPig" />
+    <PackageReference Include="RestSharp" />
+    <PackageReference Include="Selenium.Support" />
+    <PackageReference Include="Selenium.WebDriver" />
+    <PackageReference Include="Serilog" />
+    <PackageReference Include="Serilog.Sinks.File" />
+    <PackageReference Include="SkiaSharp" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="TestAutomation.Tests" />
+  </ItemGroup>
+
+</Project>

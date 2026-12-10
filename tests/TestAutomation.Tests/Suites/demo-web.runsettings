@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Demo UI suite against https://the-internet.herokuapp.com, two test classes at a time. -->
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="profile" value="demo" />
+  </TestRunParameters>
+  <NUnit>
+    <Where>cat == DemoWeb</Where>
+    <NumberOfTestWorkers>2</NumberOfTestWorkers>
+  </NUnit>
+</RunSettings>

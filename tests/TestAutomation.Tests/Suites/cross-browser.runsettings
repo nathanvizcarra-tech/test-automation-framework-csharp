@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same test in Chrome and Firefox at the same time. -->
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="profile" value="demo" />
+  </TestRunParameters>
+  <NUnit>
+    <Where>cat == CrossBrowser</Where>
+    <NumberOfTestWorkers>2</NumberOfTestWorkers>
+  </NUnit>
+</RunSettings>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sample Excel-driven UI suite. Needs a browser and network access to BASE_URL. -->
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="profile" value="demo" />
+  </TestRunParameters>
+  <NUnit>
+    <Where>cat == SampleWeb</Where>
+    <NumberOfTestWorkers>1</NumberOfTestWorkers>
+  </NUnit>
+</RunSettings>

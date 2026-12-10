@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "server": {
+    "url": "https://reportportal.example.com",
+    "project": "<YOUR_RP_PROJECT>",
+    "apiKey": "<set the environment variable ReportPortal_Server_ApiKey instead>"
+  },
+  "launch": {
+    "name": "<YOUR_LAUNCH_NAME>"
+  }
+}

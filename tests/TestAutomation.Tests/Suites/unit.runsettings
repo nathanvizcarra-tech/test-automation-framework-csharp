@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Offline unit tests of the framework: no browser, device or network needed. -->
+<RunSettings>
+  <NUnit>
+    <Where>cat == Unit</Where>
+  </NUnit>
+</RunSettings>

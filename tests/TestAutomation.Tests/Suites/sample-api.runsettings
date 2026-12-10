@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sample Excel-driven API suite. Needs network access to API_BASE_URL. -->
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="profile" value="demo" />
+    <Parameter name="isAPITest" value="true" />
+  </TestRunParameters>
+  <NUnit>
+    <Where>cat == SampleApi</Where>
+  </NUnit>
+</RunSettings>

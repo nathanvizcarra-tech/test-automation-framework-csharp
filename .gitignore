@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+TestResults/
+*.user
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+
+# Test output
+test-output/
+Screenshot/
+appium.log
+
+# Local secrets - never commit
+.env
+**/google-sheet-credentials.json
+**/kobiton/Credential.json
+appsettings.local.json

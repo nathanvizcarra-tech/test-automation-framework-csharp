@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Demo API suite against https://jsonplaceholder.typicode.com. No browser is started. -->
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="profile" value="demo" />
+    <Parameter name="isAPITest" value="true" />
+  </TestRunParameters>
+  <NUnit>
+    <Where>cat == DemoApi</Where>
+  </NUnit>
+</RunSettings>

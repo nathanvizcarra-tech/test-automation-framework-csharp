@@ -1,0 +1,11 @@
+# Local Selenium Grid for running the UI suites against a remote browser.
+#   docker compose up -d
+#   dotnet test -s tests/TestAutomation.Tests/Suites/demo-web.runsettings   (with AUTOMATION_seleniumServer=http://localhost:4444)
+# Watch the browser live at http://localhost:7900 (password: secret).
+services:
+  chrome:
+    image: selenium/standalone-chrome:latest
+    shm_size: 2gb
+    ports:
+      - "4444:4444"
+      - "7900:7900"

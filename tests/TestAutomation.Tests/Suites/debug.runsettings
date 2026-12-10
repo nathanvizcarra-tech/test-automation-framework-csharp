@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Scratch suite for one test: replace the name with the test you are working on. -->
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="profile" value="demo" />
+    <Parameter name="logLevel" value="Debug" />
+  </TestRunParameters>
+  <NUnit>
+    <Where>test =~ TS_T1_SAMPLE_WEB_HOME_001</Where>
+    <NumberOfTestWorkers>1</NumberOfTestWorkers>
+  </NUnit>
+</RunSettings>

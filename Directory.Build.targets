@@ -1,0 +1,9 @@
+<Project>
+  <!-- The AWS SDK ships an optional, unsigned lint analyzer. It is not needed, and Windows Smart App Control
+       refuses to load it, which would fail the build: leave it out of the compilation. -->
+  <Target Name="RemoveAwsAnalyzers" BeforeTargets="CoreCompile">
+    <ItemGroup>
+      <Analyzer Remove="@(Analyzer)" Condition="$([System.String]::Copy('%(Filename)').StartsWith('AWSSDK.'))" />
+    </ItemGroup>
+  </Target>
+</Project>
