@@ -1,12 +1,13 @@
 # Test Automation Framework for C#: Selenium · Appium · RestSharp · NUnit
 
-A C#/.NET port of the Java framework in `claudetestproject-template`. It covers web, mobile and API tests, with the
+[![CI](https://github.com/nathanvizcarra-tech/test-automation-framework-csharp/actions/workflows/ci.yml/badge.svg)](https://github.com/nathanvizcarra-tech/test-automation-framework-csharp/actions/workflows/ci.yml)
+
+A C#/.NET port of the Java [test-automation-framework](https://github.com/nathanvizcarra-tech/test-automation-framework). It covers web, mobile and API tests, with the
 same structure and concepts.
 
-> **Status:** the solution builds without warnings. The tests have **not been run yet**: Smart App Control on the
-> Windows PC where the port was written blocks `NUnit3.TestAdapter.dll`
-> (see [Troubleshooting](#troubleshooting)). The mobile, Kobiton, ReportPortal, Jenkins and GitHub Actions parts have
-> not been tried either.
+> **Status:** the unit, API demo and web demo (headless Chrome) suites run in GitHub Actions. The sample and
+> cross-browser suites and the mobile, Kobiton, ReportPortal and Jenkins parts compile or are written, but have not
+> been run yet.
 
 ## Quick start
 
